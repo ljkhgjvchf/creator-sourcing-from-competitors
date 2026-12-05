@@ -1,0 +1,1 @@
+Hi {name}! Loved your recent posts. We make {product} and I think your audience would like it. Can I send you the details by email?

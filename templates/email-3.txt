@@ -1,0 +1,8 @@
+Subject: Last note from {brand}
+Hi {name},
+
+Last message from me, promise.
+
+If the timing is wrong now, just reply "later" and I'll check back in 3 months.
+
+{sender}

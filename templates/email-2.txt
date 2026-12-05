@@ -1,0 +1,12 @@
+Subject: Following up: {brand} x {name}
+Hi {name},
+
+Quick follow-up on my last note.
+
+The offer stands: {offer}. I can send you access today, no strings.
+
+Worth a try?
+
+{sender}
+
+Reply "stop" and I won't write again.

@@ -1,0 +1,3 @@
+# one Instagram handle per line (your competitors)
+@competitor_one
+@competitor_two

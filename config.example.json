@@ -1,0 +1,24 @@
+{
+  "posts_per_competitor": 50,
+  "max_seeds": 40,
+  "similar_per_seed": 10,
+  "rules": {
+    "min_followers": 3000,
+    "max_followers": 150000,
+    "include_any": [],
+    "exclude_words": ["shop", "store", "agency", "giveaway"],
+    "max_days_since_post": 45
+  },
+  "brand": {
+    "brand": "YourBrand",
+    "sender": "Your Name",
+    "offer": "a free month for your audience plus 20% on every sale",
+    "product": "your product in 5 words"
+  },
+  "sequence": [
+    {"template": "email-1.txt", "wait_days": 4},
+    {"template": "email-2.txt", "wait_days": 6},
+    {"template": "email-3.txt", "wait_days": 0}
+  ],
+  "max_emails_per_run": 40
+}

@@ -1,0 +1,12 @@
+Subject: {brand} x {name}?
+Hi {name},
+
+I saw your posts for brands like ours, and your audience is the one we serve.
+
+We make {product}. We'd like to offer {offer}.
+
+Would you like to try it this month?
+
+{sender}
+
+If you'd rather not hear from us, reply "stop" and I won't write again.
